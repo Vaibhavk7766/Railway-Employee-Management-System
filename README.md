@@ -1,27 +1,75 @@
-# HR-Management-System-in-Java-using-swing-framework
-I've Develop this HR Management System in Java swing framework for learning purpose using MySql Database. 
+# Railway Employee Management System
+
+A Java-based desktop application designed to simplify railway employee management through an interactive graphical interface and MySQL database integration.
+
 ## Features
-Although its a basic HR Management System made with java and MySQL database, but it has alot of versatile functionalities. Mentioning below.
-1. You can add, delete, update and search Employee record in database.
-2. You can add, delete, update and search Salary Slip of employee in database.
-3. You can add, delete, update and search Daily Task of employee in database.
-4. You can create , delete , update , search and forget password login results in database.
-5. You can generate, delete, update and search Salry Slip of employee in database.
-6. Multi-Threaded Splash Screen.
 
-## Interface
-![main](https://user-images.githubusercontent.com/30287193/30248702-59af5338-9646-11e7-813d-772269696483.png)
+1. **Employee Management** – Add, search, and update railway employee records.
+2. **Duty Management** – Manage employee duties and attendance.
+3. **Daily Work Management** – Record and submit daily work details.
+4. **Salary Management** – Access employee salary management functionality.
+5. **User Management** – Manage application users and login credentials.
+6. **Database Integration** – Store and retrieve employee information using MySQL.
+7. **Interactive Interface** – User-friendly graphical interface built with Java Swing.
 
-## Dependencies
-You must have Java JDK 1.8 or microsoft MySQL connector for database.
-1. mysql-connector-java-5.1.39-bin.jar
-2. JDK 1.8
-## Built with
-1. Java
-2. Swing Framework
-3. MySQL database
+## Technologies Used
 
-## Support Developer
-You can Donate Some Ether to the Developer. 
-                
-    Ethereum Address : 0x39886D0BFccc74D8CCb21c44534a41eC626620b3
+- Java
+- Java Swing
+- JDBC
+- MySQL
+- MySQL Connector/J
+- IntelliJ IDEA
+
+## Project Structure
+
+```text
+Railway-Employee-Management-System/
+├── src/
+├── db/
+├── public/
+├── README.md
+├── LICENSE
+└── .gitignore
+```
+
+## Requirements
+
+- Java Development Kit (JDK)
+- MySQL Server
+- MySQL Connector/J
+- IntelliJ IDEA
+
+## Database Setup
+
+1. Install and start MySQL Server.
+2. Create a database named `gms`.
+3. Import `railway_employee_management.sql` from the `db` folder.
+4. Configure the database connection using the following environment variables:
+
+```text
+DB_URL=jdbc:mysql://localhost:3306/gms
+DB_USER=root
+DB_PASSWORD=your_mysql_password
+```
+
+Replace `your_mysql_password` with your MySQL password.
+
+## How to Run
+
+1. Clone or download the repository.
+2. Open the project in IntelliJ IDEA.
+3. Add MySQL Connector/J to the project dependencies.
+4. Configure the database connection.
+5. Run `SplashForm.java` to launch the application.
+
+## Project Objective
+
+To provide an organized desktop-based solution for railway employee records, duty management, attendance, and salary-related administrative operations.
+
+## Future Enhancements
+
+- Improved dashboard and reporting.
+- Advanced employee analytics.
+- Enhanced salary slip generation.
+- Better user authentication and security.
