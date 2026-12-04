@@ -1,0 +1,18 @@
+# IntelliJ files
+.idea/
+
+# Compiled files
+out/
+build/
+*.class
+
+# Temporary files
+*.log
+*.tmp
+
+# Editor files
+.vscode/
+
+# Windows files
+Thumbs.db
+.DS_Store
